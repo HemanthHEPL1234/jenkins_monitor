@@ -57,7 +57,7 @@
     "lastResult": "FAILURE"
   },
   "DEV:cadp_notification_backend_nodejs": {
-    "lastChecked": 240,
+    "lastChecked": 245,
     "lastResult": "SUCCESS"
   },
   "DEV:CADP_platform_backend_nodejs": {
