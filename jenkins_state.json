@@ -52,8 +52,8 @@
     "lastResult": "SUCCESS"
   },
   "DEV:CADP_master_backend_nodejs": {
-    "lastNotified": 630,
-    "lastChecked": 630,
+    "lastNotified": 631,
+    "lastChecked": 631,
     "lastResult": "FAILURE"
   },
   "DEV:cadp_notification_backend_nodejs": {
