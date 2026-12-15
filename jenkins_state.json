@@ -105,8 +105,8 @@
     "lastResult": "SUCCESS"
   },
   "QA:Cadp-portal": {
-    "lastChecked": 1166,
-    "lastResult": "SUCCESS"
+    "lastChecked": 1168,
+    "lastResult": "ABORTED"
   },
   "QA:CADP_Client_WS_backend": {
     "lastChecked": 289,
