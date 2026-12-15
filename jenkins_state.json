@@ -113,8 +113,8 @@
     "lastResult": "SUCCESS"
   },
   "QA:CADP_RBAC_backend_nodejs": {
-    "lastChecked": 519,
-    "lastResult": "SUCCESS"
+    "lastChecked": 522,
+    "lastResult": "ABORTED"
   },
   "QA:cadp-chat-backend": {
     "lastChecked": 99,
