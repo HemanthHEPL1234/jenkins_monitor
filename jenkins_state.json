@@ -109,8 +109,8 @@
     "lastResult": "ABORTED"
   },
   "QA:CADP_Client_WS_backend": {
-    "lastChecked": 289,
-    "lastResult": "SUCCESS"
+    "lastChecked": 292,
+    "lastResult": "ABORTED"
   },
   "QA:CADP_RBAC_backend_nodejs": {
     "lastChecked": 523,
