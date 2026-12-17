@@ -81,8 +81,8 @@
     "lastResult": "FAILURE"
   },
   "QA:CADP_Client_WS_Metadata_Backend_Node": {
-    "lastChecked": 181,
-    "lastResult": "SUCCESS"
+    "lastChecked": 182,
+    "lastResult": "ABORTED"
   },
   "QA:cadp_notification_backend_nodejs": {
     "lastChecked": 247,
