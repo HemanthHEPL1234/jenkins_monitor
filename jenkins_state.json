@@ -89,8 +89,8 @@
     "lastResult": "ABORTED"
   },
   "QA:CADP_platform_backend_nodejs": {
-    "lastChecked": 136,
-    "lastResult": "SUCCESS"
+    "lastChecked": 137,
+    "lastResult": "ABORTED"
   },
   "QA:Cadp_template_backend_nodejs": {
     "lastChecked": 165,
