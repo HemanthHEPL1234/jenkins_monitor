@@ -40,8 +40,8 @@
     "lastResult": "SUCCESS"
   },
   "DEV:cadp-chat-backend": {
-    "lastChecked": 97,
-    "lastResult": "SUCCESS"
+    "lastChecked": 101,
+    "lastResult": "ABORTED"
   },
   "DEV:CADP_Client_WS_backend": {
     "lastChecked": 297,
