@@ -116,9 +116,8 @@
     "lastResult": "SUCCESS"
   },
   "QA:cadp-chat-backend": {
-    "lastNotified": 108,
-    "lastChecked": 108,
-    "lastResult": "FAILURE"
+    "lastChecked": 109,
+    "lastResult": "SUCCESS"
   },
   "UAT:cadp-chat-backend": {
     "lastChecked": 96,
