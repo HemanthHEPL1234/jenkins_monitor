@@ -40,12 +40,13 @@
     "lastResult": "SUCCESS"
   },
   "DEV:cadp-chat-backend": {
-    "lastChecked": 110,
+    "lastChecked": 111,
     "lastResult": "SUCCESS"
   },
   "DEV:CADP_Client_WS_backend": {
-    "lastChecked": 300,
-    "lastResult": "SUCCESS"
+    "lastNotified": 301,
+    "lastChecked": 301,
+    "lastResult": "FAILURE"
   },
   "DEV:CADP_Client_WS_Metadata_Backend_Node": {
     "lastChecked": 185,
