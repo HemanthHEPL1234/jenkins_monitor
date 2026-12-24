@@ -44,9 +44,8 @@
     "lastResult": "SUCCESS"
   },
   "DEV:CADP_Client_WS_backend": {
-    "lastNotified": 301,
-    "lastChecked": 301,
-    "lastResult": "FAILURE"
+    "lastChecked": 302,
+    "lastResult": "SUCCESS"
   },
   "DEV:CADP_Client_WS_Metadata_Backend_Node": {
     "lastChecked": 186,
