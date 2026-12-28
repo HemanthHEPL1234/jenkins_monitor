@@ -108,15 +108,16 @@
     "lastResult": "SUCCESS"
   },
   "QA:CADP_Client_WS_backend": {
-    "lastChecked": 299,
-    "lastResult": "SUCCESS"
+    "lastNotified": 303,
+    "lastChecked": 303,
+    "lastResult": "FAILURE"
   },
   "QA:CADP_RBAC_backend_nodejs": {
     "lastChecked": 534,
     "lastResult": "SUCCESS"
   },
   "QA:cadp-chat-backend": {
-    "lastChecked": 109,
+    "lastChecked": 112,
     "lastResult": "SUCCESS"
   },
   "UAT:cadp-chat-backend": {
