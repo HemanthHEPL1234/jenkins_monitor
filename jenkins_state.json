@@ -110,9 +110,8 @@
     "lastResult": "SUCCESS"
   },
   "QA:CADP_Client_WS_backend": {
-    "lastNotified": 303,
-    "lastChecked": 303,
-    "lastResult": "FAILURE"
+    "lastChecked": 304,
+    "lastResult": "SUCCESS"
   },
   "QA:CADP_RBAC_backend_nodejs": {
     "lastChecked": 537,
