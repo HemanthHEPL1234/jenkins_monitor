@@ -60,7 +60,7 @@
     "lastResult": "SUCCESS"
   },
   "DEV:CADP_platform_backend_nodejs": {
-    "lastChecked": 141,
+    "lastChecked": 143,
     "lastResult": "ABORTED"
   },
   "DEV:CADP_RBAC_backend_nodejs": {
