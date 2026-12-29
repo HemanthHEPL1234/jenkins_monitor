@@ -93,11 +93,12 @@
     "lastResult": "SUCCESS"
   },
   "QA:Cadp_template_backend_nodejs": {
-    "lastChecked": 172,
-    "lastResult": "SUCCESS"
+    "lastNotified": 173,
+    "lastChecked": 173,
+    "lastResult": "FAILURE"
   },
   "QA:cadp_workflow_backend_nodejs": {
-    "lastChecked": 319,
+    "lastChecked": 320,
     "lastResult": "SUCCESS"
   },
   "QA:CADP_master_backend_nodejs": {
