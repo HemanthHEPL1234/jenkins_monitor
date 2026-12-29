@@ -101,8 +101,9 @@
     "lastResult": "SUCCESS"
   },
   "QA:CADP_master_backend_nodejs": {
-    "lastChecked": 654,
-    "lastResult": "SUCCESS"
+    "lastNotified": 660,
+    "lastChecked": 660,
+    "lastResult": "FAILURE"
   },
   "QA:Cadp-portal": {
     "lastNotified": 1209,
@@ -114,7 +115,7 @@
     "lastResult": "SUCCESS"
   },
   "QA:CADP_RBAC_backend_nodejs": {
-    "lastChecked": 537,
+    "lastChecked": 538,
     "lastResult": "SUCCESS"
   },
   "QA:cadp-chat-backend": {
