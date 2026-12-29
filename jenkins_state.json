@@ -100,9 +100,8 @@
     "lastResult": "SUCCESS"
   },
   "QA:CADP_master_backend_nodejs": {
-    "lastNotified": 661,
-    "lastChecked": 661,
-    "lastResult": "FAILURE"
+    "lastChecked": 662,
+    "lastResult": "SUCCESS"
   },
   "QA:Cadp-portal": {
     "lastNotified": 1213,
