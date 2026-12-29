@@ -133,8 +133,9 @@
     "lastResult": "SUCCESS"
   },
   "UAT:Cadp-portal": {
-    "lastChecked": 1172,
-    "lastResult": "ABORTED"
+    "lastNotified": 1215,
+    "lastChecked": 1215,
+    "lastResult": "FAILURE"
   },
   "UAT:CADP_master_backend_nodejs": {
     "lastNotified": 664,
