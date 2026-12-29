@@ -137,9 +137,8 @@
     "lastResult": "SUCCESS"
   },
   "UAT:CADP_master_backend_nodejs": {
-    "lastNotified": 664,
-    "lastChecked": 664,
-    "lastResult": "FAILURE"
+    "lastChecked": 665,
+    "lastResult": "SUCCESS"
   },
   "UAT:CADP_Client_WS_Metadata_Backend_Node": {
     "lastChecked": 191,
