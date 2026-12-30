@@ -68,11 +68,12 @@
     "lastResult": "SUCCESS"
   },
   "DEV:Cadp_template_backend_nodejs": {
-    "lastChecked": 170,
-    "lastResult": "SUCCESS"
+    "lastNotified": 179,
+    "lastChecked": 179,
+    "lastResult": "FAILURE"
   },
   "DEV:cadp_workflow_backend_nodejs": {
-    "lastChecked": 317,
+    "lastChecked": 322,
     "lastResult": "SUCCESS"
   },
   "DEV:Cadp-portal": {
