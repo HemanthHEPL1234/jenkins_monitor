@@ -44,11 +44,11 @@
     "lastResult": "SUCCESS"
   },
   "DEV:CADP_Client_WS_backend": {
-    "lastChecked": 306,
+    "lastChecked": 308,
     "lastResult": "SUCCESS"
   },
   "DEV:CADP_Client_WS_Metadata_Backend_Node": {
-    "lastChecked": 186,
+    "lastChecked": 192,
     "lastResult": "SUCCESS"
   },
   "DEV:CADP_master_backend_nodejs": {
